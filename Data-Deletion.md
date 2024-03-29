@@ -1,0 +1,1 @@
+**This policy is a failsafe. I only intend to use my own data. If you think I am using your data contact me immediately so we can resolve the issue.**
